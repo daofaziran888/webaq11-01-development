@@ -1,0 +1,34 @@
+[
+  {
+    "id": "north-ridge",
+    "name": "北坡样线",
+    "habitat": "针阔混交林",
+    "route": "TRAN-0003",
+    "visit": "SITE-0003",
+    "revision": "R3"
+  },
+  {
+    "id": "reed-bank",
+    "name": "苇湾缓冲带",
+    "habitat": "河岸湿地",
+    "route": "TRAN-0002",
+    "visit": "SITE-0002",
+    "revision": "W2"
+  },
+  {
+    "id": "orchard-margin",
+    "name": "老果园边界",
+    "habitat": "次生灌丛",
+    "route": "TRAN-0001",
+    "visit": "SITE-0001",
+    "revision": "O1"
+  },
+  {
+    "id": "east-pond",
+    "name": "东塘回水区",
+    "habitat": "浅水池塘",
+    "route": "TRAN-0003",
+    "visit": "SITE-0003",
+    "revision": "E2"
+  }
+]

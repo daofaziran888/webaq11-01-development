@@ -1,0 +1,25 @@
+{
+  "site": "orchard-margin",
+  "revision": "O1",
+  "instructions": "经值守入口进入，在日落前返回。",
+  "tile": "orchard-margin.webp",
+  "checkpoints": [
+    {
+      "id": "orchard-margin-1",
+      "name": "栅门标记",
+      "east": 466,
+      "north": 694,
+      "elevation": 73,
+      "note": "记录现场状态并确认标记可见。"
+    },
+    {
+      "id": "orchard-margin-2",
+      "name": "果园边缘",
+      "east": 485,
+      "north": 664,
+      "elevation": 130,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    }
+  ],
+  "notices": []
+}

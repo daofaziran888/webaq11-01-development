@@ -1,0 +1,38 @@
+{
+  "site": "north-ridge",
+  "revision": "R3",
+  "instructions": "雨后先核实山脊木栈道再进入。",
+  "tile": "north-ridge.webp",
+  "checkpoints": [
+    {
+      "id": "north-ridge-1",
+      "name": "林缘标桩",
+      "east": 430,
+      "north": 670,
+      "elevation": 116,
+      "note": "记录现场状态并确认标记可见。"
+    },
+    {
+      "id": "north-ridge-2",
+      "name": "北坡沟口",
+      "east": 449,
+      "north": 640,
+      "elevation": 177,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    },
+    {
+      "id": "north-ridge-3",
+      "name": "山脊样方",
+      "east": 468,
+      "north": 610,
+      "elevation": 238,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    }
+  ],
+  "notices": [
+    {
+      "severity": "注意",
+      "text": "山脊转弯处没有护栏。"
+    }
+  ]
+}

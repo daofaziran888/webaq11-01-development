@@ -1,0 +1,38 @@
+{
+  "site": "east-pond",
+  "revision": "E2",
+  "instructions": "湿地边缘易滑，只在调查标记内取样。",
+  "tile": "east-pond.webp",
+  "checkpoints": [
+    {
+      "id": "east-pond-1",
+      "name": "潮位界",
+      "east": 484,
+      "north": 706,
+      "elevation": 31,
+      "note": "记录现场状态并确认标记可见。"
+    },
+    {
+      "id": "east-pond-2",
+      "name": "水样瓶架",
+      "east": 503,
+      "north": 676,
+      "elevation": 39,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    },
+    {
+      "id": "east-pond-3",
+      "name": "下游复核桩",
+      "east": 522,
+      "north": 646,
+      "elevation": 47,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    }
+  ],
+  "notices": [
+    {
+      "severity": "注意",
+      "text": "远离塘边软土。"
+    }
+  ]
+}

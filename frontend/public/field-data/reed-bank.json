@@ -1,0 +1,50 @@
+{
+  "site": "reed-bank",
+  "revision": "W2",
+  "instructions": "水位变化快，从碎石便道到达观测点。",
+  "tile": "reed-bank.webp",
+  "checkpoints": [
+    {
+      "id": "reed-bank-1",
+      "name": "水位尺",
+      "east": 448,
+      "north": 682,
+      "elevation": 22,
+      "note": "记录现场状态并确认标记可见。"
+    },
+    {
+      "id": "reed-bank-2",
+      "name": "芦苇样方",
+      "east": 467,
+      "north": 652,
+      "elevation": 27,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    },
+    {
+      "id": "reed-bank-3",
+      "name": "排口",
+      "east": 486,
+      "north": 622,
+      "elevation": 31,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    },
+    {
+      "id": "reed-bank-4",
+      "name": "备用水样点",
+      "east": 505,
+      "north": 592,
+      "elevation": 36,
+      "note": "沿已标记的行进线核对点位，拍照后在任务中标记。"
+    }
+  ],
+  "notices": [
+    {
+      "severity": "限行",
+      "text": "高水位时不越过第二道水尺。"
+    },
+    {
+      "severity": "注意",
+      "text": "携带防水记录册，芦苇带尽量沿原脚印前进。"
+    }
+  ]
+}
